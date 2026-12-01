@@ -1,5 +1,43 @@
 [
   {
+    "id": 1611,
+    "torid": 146510,
+    "createdBy": "jainara.araujo",
+    "title": "Edital nº 32/2026 - Contratação de Consultoria Individual para identificar riscos e desenvolver orientação de conformidade de processos de pagamento de gestão de pessoas ",
+    "startDate": "2026-11-30T03:00:00",
+    "endDate": "2026-12-15T03:00:00",
+    "local": "Remoto",
+    "receivingEmail": "prodoc.mgi@gestao.gov.br",
+    "enabled": true,
+    "description": "Edital nº 32/2026 - Contratação de Consultoria Individual para identificar riscos e desenvolver orientação de conformidade de processos de pagamento de gestão de pessoas ",
+    "approver": "henrique.lacerda,hgo,karen.barros,livia.nogueira,luciana.aguiar,luciana.brant,MA,mayra.almeida",
+    "comments": "",
+    "created": "2026-11-26T09:21:47.574586",
+    "canApprove": false,
+    "statusDescription": "Aprovada",
+    "fonte": "pnud",
+    "url_externo": "https://parceiros.undp.org.br/opportunities"
+  },
+  {
+    "id": "unesco:6c71fbe5-1487-4fe0-663e-08df4a26c960",
+    "title": "914BRZ1159 - Publicação Edital 44/2026 - 2 vagas - Consultor Individual",
+    "description": "Consultoria especializada em Educação para fornecer insumos técnicos de apoio à implementação e modernização da plataforma do Novo Plano de Ações Articuladas (Novo PAR) da SEB/MEC",
+    "comments": "",
+    "startDate": "2026-11-30T00:00:00",
+    "endDate": "2026-12-06T00:00:00",
+    "local": "",
+    "receivingEmail": "",
+    "statusDescription": "Ongoing",
+    "created": "2026-11-30T00:00:00",
+    "torid": "unesco:6c71fbe5-1487-4fe0-663e-08df4a26c960",
+    "fonte": "unesco",
+    "orgao_parceiro": "UNESCO",
+    "url_externo": "https://roster.brasilia.unesco.org/app/selection-process-list",
+    "tor_urls": [
+      "https://apiroster.brasilia.unesco.org/api/public/download/73463fc3-593e-4c4b-4666-08df4bb5502b"
+    ]
+  },
+  {
     "id": "unesco:3c15c139-432a-49d8-0262-08df456fcfca",
     "title": "Projeto 914BRZ3051 - EDITAL 28/2026 ",
     "description": "Especialista em realizar estudo e avaliação dos resultados e impactos do Serviço de Convivência e Fortalecimento de Vínculos (SCFV).",
@@ -74,7 +112,8 @@
     "tor_urls": [
       "https://oei.int/wp-content/uploads/2024/09/procedimento-de-contratacao-v7-publico.pdf",
       "https://oei.int/wp-content/uploads/2026/11/edital-licitacao-no-13360-oei-funai-aecid-republicacao.pdf",
-      "https://oei.int/wp-content/uploads/2026/11/link-para-licitacao-no-13360-2026-republicacao.pdf"
+      "https://oei.int/wp-content/uploads/2026/11/link-para-licitacao-no-13360-2026-republicacao.pdf",
+      "https://oei.int/wp-content/uploads/2026/11/errata-i-13360-2026-oei-funai-aecid.pdf"
     ]
   },
   {
@@ -586,7 +625,7 @@
     "createdBy": "hugo.jose@undp.org",
     "title": "IC - Individual Consultant (IC) Assignment to Conduct a Digital Readiness Assessment (DRA) of Brazil’s Transport Sector",
     "startDate": "2026-11-11T03:00:00",
-    "endDate": "2026-11-25T03:00:00",
+    "endDate": "2026-12-02T03:00:00",
     "local": "Remoto",
     "receivingEmail": "ic.procurement.br@undp.org",
     "enabled": true,
@@ -5011,7 +5050,8 @@
       "https://oei.int/wp-content/uploads/2026/08/relatorio-de-avaliacao-propostas-tecnicas-13125-2026-oei-mdhc.pdf",
       "https://oei.int/wp-content/uploads/2026/08/informacao-sessao-abertura-propostas-de-preco-e-classificacao-final-13125-2026-oei-mdhc.pdf",
       "https://oei.int/wp-content/uploads/2026/08/ata-de-abertura-dos-envelopes-proposnta-de-preco-e-classificacao-final-13125-2026-oei-mdhc.pdf",
-      "https://oei.int/wp-content/uploads/2026/08/jsbrasil-recurso-pontuacao-tecnica-concorrencia-13125-2026-oei-mdhc.pdf"
+      "https://oei.int/wp-content/uploads/2026/08/jsbrasil-recurso-pontuacao-tecnica-concorrencia-13125-2026-oei-mdhc.pdf",
+      "https://oei.int/wp-content/uploads/2026/08/recurso-instituto-veredas-13125-2026-oei-mdhc.pdf"
     ]
   },
   {
