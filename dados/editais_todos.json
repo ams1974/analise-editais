@@ -1,5 +1,157 @@
 [
   {
+    "id": 1616,
+    "torid": 146516,
+    "createdBy": "ana.correia",
+    "title": "Contratação de consultoria técnica especializada em matéria de defesa da concorrência para a elaboração de estudo prospectivo destinado a subsidiar a preparação do novo Guia de Atos de Concentração Horizontais.",
+    "startDate": "2026-12-04T03:00:00",
+    "endDate": "2026-12-20T03:00:00",
+    "local": "Brasília - DF ou remoto.",
+    "receivingEmail": "prodoc@cade.gov.br",
+    "enabled": true,
+    "description": "O candidato que não enviar proposta de projeto ou enviar o currículo com informações incompletas será eliminado.\r\n\r\nOs interessados em participar do certame devem encaminhar curriculum vitae para prodoc@cade.gov.br até 15 dias após a divulgação da oportunidade no portal de parceiros do PNUD, conforme orientações estabelecidas neste Termo de Referência. Favor indicar no campo “assunto” o código: Guia de Atos de Concentração Horizontais – [nome do candidato].\r\n\r\nAs entrevistas serão agendadas pela equipe do CADE. Somente candidatos pré-selecionados serão convocados. Os custos para a entrevista serão arcados pelo candidato. Caso o candidato não resida no Distrito Federal, a entrevista poderá ser realizada por videoconferência. Para os candidatos residentes no Distrito Federal, a entrevista poderá ser realizada na sede do Cade ou por videoconferência.\r\n\r\nSerão automaticamente desclassificados os candidatos que não possuam a qualificação profissional mínima prevista no Termo de Referência, bem como os candidatos que não comparecerem à entrevista.\r\n\r\nOs comprovantes da qualificação profissional e fluência em inglês do candidato deverão ser entregues após a entrevista, em data a ser definida, sob pena de desclassificação.",
+    "approver": "aline.santana,andrea.bolzon,brenda.felix,carolina.parisotto,kalyandra.leite,livia.nogueira,livia.silva,michelle.santos,rosana.tomazini",
+    "comments": "Observações do(a) PA: O TR 146516 refletido na RC UNDP-BRA-1012252. O valor é R$ 90.000,00.  O TR foi analisado, previamente, pela gerente e pela assistente, e atende ao tempo de vigência do projeto.",
+    "created": "2026-12-02T16:20:56.8520816",
+    "canApprove": false,
+    "statusDescription": "Aprovada",
+    "fonte": "pnud",
+    "url_externo": "https://parceiros.undp.org.br/opportunities"
+  },
+  {
+    "id": "unesco:75ec5138-c0bd-4737-0467-08df4f0517e2",
+    "title": "914BRZ1154 - Edital 07/2026 - 01 perfil - Consultoria Individual",
+    "description": "Consultoria especializada em inteligência artificial aplicada para a realização de estudos exploratórios relacionados à avaliação educacional, com ênfase no ENEM. ",
+    "comments": "",
+    "startDate": "2026-12-04T00:00:00",
+    "endDate": "2026-12-13T00:00:00",
+    "local": "",
+    "receivingEmail": "",
+    "statusDescription": "Ongoing",
+    "created": "2026-12-04T00:00:00",
+    "torid": "unesco:75ec5138-c0bd-4737-0467-08df4f0517e2",
+    "fonte": "unesco",
+    "orgao_parceiro": "UNESCO",
+    "url_externo": "https://roster.brasilia.unesco.org/app/selection-process-list",
+    "tor_urls": [
+      "https://apiroster.brasilia.unesco.org/api/public/download/851ad2ca-5f7f-4677-7135-08df51259097"
+    ]
+  },
+  {
+    "id": "unesco:7535d35b-24d7-47ab-8dcd-08df4a4db7db",
+    "title": "914BRZ1166 - Edital nº 03/2026 - 01 vaga - Consultor Individual",
+    "description": "Consultoria especializada em ESG para elaboração de subsídios técnicos destinados à estruturação de incubadora de novos negócios voltada ao empreendedorismo sustentável na EJA e EPT da FUMEC.",
+    "comments": "",
+    "startDate": "2026-12-03T00:00:00",
+    "endDate": "2026-12-11T00:00:00",
+    "local": "",
+    "receivingEmail": "",
+    "statusDescription": "Ongoing",
+    "created": "2026-12-03T00:00:00",
+    "torid": "unesco:7535d35b-24d7-47ab-8dcd-08df4a4db7db",
+    "fonte": "unesco",
+    "orgao_parceiro": "UNESCO",
+    "url_externo": "https://roster.brasilia.unesco.org/app/selection-process-list",
+    "tor_urls": [
+      "https://apiroster.brasilia.unesco.org/api/public/download/2ea60635-8bf1-4ba7-fd1d-08df4f900d31"
+    ]
+  },
+  {
+    "id": "unesco:d7d96db2-ba46-4e56-8dce-08df4a4db7db",
+    "title": "914BRZ1166 - Edital nº 04/2026 - 01 vaga - Consultor Individual",
+    "description": "Consultoria especializada em ADM de negócios/inovação/empreendedorismo sustentável para elaborar estratégias para a implementar iniciativa piloto de incubadora de novos negócios em EJA e EPT",
+    "comments": "",
+    "startDate": "2026-12-03T00:00:00",
+    "endDate": "2026-12-11T00:00:00",
+    "local": "",
+    "receivingEmail": "",
+    "statusDescription": "Ongoing",
+    "created": "2026-12-03T00:00:00",
+    "torid": "unesco:d7d96db2-ba46-4e56-8dce-08df4a4db7db",
+    "fonte": "unesco",
+    "orgao_parceiro": "UNESCO",
+    "url_externo": "https://roster.brasilia.unesco.org/app/selection-process-list",
+    "tor_urls": [
+      "https://apiroster.brasilia.unesco.org/api/public/download/c3ceaf5e-073e-4b1b-fd27-08df4f900d31"
+    ]
+  },
+  {
+    "id": "unesco:49955b42-92c4-4d36-8dcf-08df4a4db7db",
+    "title": "914BRZ1166 - Edital nº 05.2026 - 01 vaga - Consultor Individual",
+    "description": "Consultoria especializada em Administração ou áreas correlatas para integração e consolidação de contribuições técnicas relacionadas à estruturação de iniciativa piloto de incubadora de novos negócios",
+    "comments": "",
+    "startDate": "2026-12-03T00:00:00",
+    "endDate": "2026-12-11T00:00:00",
+    "local": "",
+    "receivingEmail": "",
+    "statusDescription": "Ongoing",
+    "created": "2026-12-03T00:00:00",
+    "torid": "unesco:49955b42-92c4-4d36-8dcf-08df4a4db7db",
+    "fonte": "unesco",
+    "orgao_parceiro": "UNESCO",
+    "url_externo": "https://roster.brasilia.unesco.org/app/selection-process-list",
+    "tor_urls": [
+      "https://apiroster.brasilia.unesco.org/api/public/download/b0e18f5d-8b52-4509-fd2c-08df4f900d31"
+    ]
+  },
+  {
+    "id": "unesco:8ea58f19-a4d1-46f7-8dd0-08df4a4db7db",
+    "title": "914BRZ1166 - Edital nº 06.2026 - 01 vaga - Consultor Individual",
+    "description": "Consultoria especializada em Direito Comercial/Empresarial para elaborar subsídios técnicos que auxiliem a estruturação de iniciativa piloto de incubadora de novos negócios em EJA e EPT",
+    "comments": "",
+    "startDate": "2026-12-03T00:00:00",
+    "endDate": "2026-12-11T00:00:00",
+    "local": "",
+    "receivingEmail": "",
+    "statusDescription": "Ongoing",
+    "created": "2026-12-03T00:00:00",
+    "torid": "unesco:8ea58f19-a4d1-46f7-8dd0-08df4a4db7db",
+    "fonte": "unesco",
+    "orgao_parceiro": "UNESCO",
+    "url_externo": "https://roster.brasilia.unesco.org/app/selection-process-list",
+    "tor_urls": [
+      "https://apiroster.brasilia.unesco.org/api/public/download/aac7c409-a231-45a3-fd35-08df4f900d31"
+    ]
+  },
+  {
+    "id": "unesco:b6718ca0-7913-4891-935d-08df4aedfa7f",
+    "title": "914BRZ1166 - Edital nº 07/2026 - 01 vaga - Consultor Individual",
+    "description": "Consultoria Especializada em Educação e Pesquisa em Educação para elaborar subsídios técnicos voltados ao aprimoramento da atuação da FUMEC na oferta educacional para imigrantes em EJA e em EPT.",
+    "comments": "",
+    "startDate": "2026-12-03T00:00:00",
+    "endDate": "2026-12-11T00:00:00",
+    "local": "",
+    "receivingEmail": "",
+    "statusDescription": "Ongoing",
+    "created": "2026-12-03T00:00:00",
+    "torid": "unesco:b6718ca0-7913-4891-935d-08df4aedfa7f",
+    "fonte": "unesco",
+    "orgao_parceiro": "UNESCO",
+    "url_externo": "https://roster.brasilia.unesco.org/app/selection-process-list",
+    "tor_urls": [
+      "https://apiroster.brasilia.unesco.org/api/public/download/bee27a26-2aca-4992-fd3a-08df4f900d31"
+    ]
+  },
+  {
+    "id": "unesco:4563ab63-7d6d-462c-935e-08df4aedfa7f",
+    "title": "914BRZ1166 - Edital nº 08/2026 - 01 vaga - Consultor Individual",
+    "description": "Consultoria especializada em Educação para elaborar proposta de ações pedagógicas de acolhimento aos imigrantes à aprendizagem da língua portuguesa para aprimorar a atuação da FUMEC na oferta para EJA",
+    "comments": "",
+    "startDate": "2026-12-03T00:00:00",
+    "endDate": "2026-12-11T00:00:00",
+    "local": "",
+    "receivingEmail": "",
+    "statusDescription": "Ongoing",
+    "created": "2026-12-03T00:00:00",
+    "torid": "unesco:4563ab63-7d6d-462c-935e-08df4aedfa7f",
+    "fonte": "unesco",
+    "orgao_parceiro": "UNESCO",
+    "url_externo": "https://roster.brasilia.unesco.org/app/selection-process-list",
+    "tor_urls": [
+      "https://apiroster.brasilia.unesco.org/api/public/download/fddd72ba-ab56-4ff3-fd02-08df4f900d31"
+    ]
+  },
+  {
     "id": "oei:contratacao-de-consultor-projeto-abdi-tr-13440",
     "title": "Contratação de consultor PROJETO ABDI – TR 13440",
     "description": "Contratar consultoria técnica especializada, na modalidade individual por produto, para consolidar, a partir de estudo e benchmark comparativo com países ibero-americanos, a metodologia, os fluxos de trabalho, a governança e a gestão documental do apoio técnico prestado pelo HUBTEC a órgãos e entidades do governo federal em compras públicas para inovação e intervenções públicas complexas. A contratação tem como finalidades: Identificar e analisar experiências de unidades congêneres em países ibero-americanos. Diagnosticar a atuação do HUBTEC: iniciativas assessoradas, fluxos, instrumentos e capacidades. Propor melhorias na organização dos conteúdos e trilhas da plataforma InovaCPIn. Codificar e padronizar a tecnologia administrativa oferecida aos parceiros: rotinas, governança e artefatos. Consolidar resultados e lições aprendidas e propor a estruturação do PMO do HUBTEC. Elaborar plano de escalonamento e institucionalização do escritório.",
@@ -191,7 +343,8 @@
       "https://oei.int/wp-content/uploads/2024/09/procedimento-de-contratacao-v7-publico.pdf",
       "https://oei.int/wp-content/uploads/2026/11/edital-licitacao-no-13360-oei-funai-aecid-republicacao.pdf",
       "https://oei.int/wp-content/uploads/2026/11/link-para-licitacao-no-13360-2026-republicacao.pdf",
-      "https://oei.int/wp-content/uploads/2026/11/errata-i-13360-2026-oei-funai-aecid.pdf"
+      "https://oei.int/wp-content/uploads/2026/11/errata-i-13360-2026-oei-funai-aecid.pdf",
+      "https://oei.int/wp-content/uploads/2026/11/resposta-a-pedido-de-esclarecimento-01-13360-2026-oei-funai-aecid.pdf"
     ]
   },
   {
@@ -1661,7 +1814,8 @@
       "https://oei.int/wp-content/uploads/2026/10/resposta-a-pedido-de-esclarecimento-05-a-08-13320-2026-oei-seed-pr.pdf",
       "https://oei.int/wp-content/uploads/2026/10/resposta-a-pedido-de-esclarecimento-09-13320-oei-seed-pr.pdf",
       "https://oei.int/wp-content/uploads/2026/10/resposta-a-pedido-de-esclarecimento-10-13320-2026-oei-seed-pr.pdf",
-      "https://oei.int/wp-content/uploads/2026/10/resposta-a-pedido-de-esclarecimento-11-e-12-13320-2026-oei-seed-pr.pdf"
+      "https://oei.int/wp-content/uploads/2026/10/resposta-a-pedido-de-esclarecimento-11-e-12-13320-2026-oei-seed-pr.pdf",
+      "https://oei.int/wp-content/uploads/2026/10/resposta-a-pedido-de-esclarecimento-013-13320-2026-oei-seed-pr.pdf"
     ]
   },
   {
@@ -5131,7 +5285,9 @@
       "https://oei.int/wp-content/uploads/2026/08/jsbrasil-recurso-pontuacao-tecnica-concorrencia-13125-2026-oei-mdhc.pdf",
       "https://oei.int/wp-content/uploads/2026/08/recurso-instituto-veredas-13125-2026-oei-mdhc.pdf",
       "https://oei.int/wp-content/uploads/2026/08/contrarazoes-instituto-veredas.pdf",
-      "https://oei.int/wp-content/uploads/2026/08/contrarrazoes-js-brasil-13125-2026-oei-mdhc.pdf"
+      "https://oei.int/wp-content/uploads/2026/08/contrarrazoes-js-brasil-13125-2026-oei-mdhc.pdf",
+      "https://oei.int/wp-content/uploads/2026/08/decisao-de-recurso-jsbrasil-13125-2026-oei-mdhc.pdf",
+      "https://oei.int/wp-content/uploads/2026/08/decisao-de-recurso-instituto-veredas-13125-2026-oei-mdhc.pdf"
     ]
   },
   {
