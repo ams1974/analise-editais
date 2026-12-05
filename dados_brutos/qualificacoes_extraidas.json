@@ -14855,5 +14855,49 @@
     "descricao": "Consultoria especializada em inteligência artificial aplicada para a realização de estudos exploratórios relacionados à avaliação educacional, com ênfase no ENEM. ",
     "local": "",
     "data_fim": "2026-12-13"
+  },
+  {
+    "torid": "oei:contratacao-de-consultor-projeto-memp-sebrae-2024-tr-13476",
+    "graduacao": [],
+    "graduacao_desejavel": [],
+    "pos_graduacao": false,
+    "pos_graduacao_desejavel": false,
+    "mestrado": false,
+    "mestrado_desejavel": false,
+    "doutorado": false,
+    "doutorado_desejavel": false,
+    "experiencia_exigida": true,
+    "anos_experiencia": 3,
+    "experiencia_outro_criterio": null,
+    "anos_experiencia_desejavel": null,
+    "ferramentas": [],
+    "ferramentas_desejaveis": [],
+    "idiomas": [],
+    "idiomas_desejaveis": [],
+    "certificacoes": [],
+    "certificacoes_desejaveis": [],
+    "valor": "120.000,00",
+    "area_principal": "",
+    "requisitos_obrigatorios": [
+      "- experiência comprovada de no mínimo 3 (três) anos de atuação no ecossistema do cooperativismo",
+      "brasileiro (cooperativas de crédito, federações e confederações, fundações, institutos e demais",
+      "entidades do sistema cooperativista)",
+      "- conhecimento da língua inglesa em nível intermediário ou superior.",
+      "- experiência em relacionamento institucional com instituições financeiras e na estruturação de",
+      "parcerias ou instrumentos de adesão, ou em crédito e financiamento para micro e pequenos",
+      "- experiência em planejamento e organização de eventos e webinars e em comunicação estratégica",
+      "- experiência com finanças sustentáveis, crédito climático ou esg.",
+      "os requisitos mínimos de qualificação e as exigências específicas são de caráter eliminatório. a",
+      "etapa de qualificação e habilitação consistirá na verificação do preenchimento integral do formulário"
+    ],
+    "requisitos_desejaveis": [],
+    "entregaveis": [
+      "Diagnóstico da interlocução já existente com sistemas de cooperativas de crédito e entidades representativas do cooperativismo (estágio atual, pontos focais, interesses e pendências) e plano de trabalho da"
+    ],
+    "competencias": [],
+    "titulo": "Contratação de consultor PROJETO MEMP/SEBRAE/2024 – TR 13476",
+    "descricao": "Contratar um consultor individual especialista em relacionamento com instituições financeiras, com foco em cooperativas de crédito. Ao longo de 12 meses, ele vai estruturar e conduzir a estratégia de relacionamento e de adesão dessas instituições à Plataforma Empreender Clima, com as seguintes atribuições: a) ampliar a interlocução com cooperativas de crédito e entidades representativas do cooperativismo b) estruturar os instrumentos de adesão (Termo de Adesão, Guia de Adesão Institucional e Manual Técnico de Adesão) e conduzir o piloto de adesão c) propor melhorias à plataforma, junto à equipe de tecnologia, a partir dos retornos das instituições d) planejar eventos e webinars e conduzir a estratégia de comunicação voltada às cooperativas e aos empreendedores.",
+    "local": "Remoto",
+    "data_fim": "2026-12-08"
   }
 ]
