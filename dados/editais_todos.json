@@ -1,5 +1,43 @@
 [
   {
+    "id": 1622,
+    "torid": 146518,
+    "createdBy": "ana.correia",
+    "title": "Contratação de consultoria técnica especializada em matéria de defesa da concorrência para fornecer insumos para atualização do Guia de Termo de Compromisso de Cessação (TCC) do Cade.",
+    "startDate": "2026-12-08T03:00:00",
+    "endDate": "2027-01-08T03:00:00",
+    "local": "Remoto",
+    "receivingEmail": "prodoc@cade.gov.br",
+    "enabled": true,
+    "description": "O processo seletivo está aberto para participação de candidatos estrangeiros e brasileiros, residentes tanto no Brasil quanto no exterior. É de responsabilidade do candidato a adequação às normas de permanência e autorização para trabalho no país, incluindo o visto para estrangeiros. O candidato deve estar disponível para a realização das atividades propostas conforme previsto este termo de referência.\r\n\r\nOs interessados em participar do certame devem encaminhar curriculum vitae para prodoc@cade.gov.br até 15 dias após a divulgação da oportunidade no portal de parceiros do PNUD, conforme orientações estabelecidas neste Termo de Referência. Favor indicar no campo “assunto” o código: Termo de Compromisso de Cessação (TCC) do Cade – [nome completo do candidato].\r\n\r\nAs entrevistas serão agendadas pela equipe do Cade. Somente candidatos pré-selecionados serão convocados. Os custos para a entrevista serão arcados pelo candidato. Caso o candidato não resida no Distrito Federal, a entrevista poderá ser realizada por videoconferência. Para os candidatos residentes no Distrito Federal, a entrevista poderá ser realizada na sede do Cade ou por videoconferência.\r\n\r\nSerão automaticamente desclassificados os candidatos que não possuam a qualificação profissional mínima prevista no Termo de Referência, bem como os candidatos que não comparecerem à entrevista.\r\n\r\nOs candidatos que já atuaram como servidores junto ao Cade e que se enquadrem no artigo 2º da Lei 12.813, de 16 de maio de 2013, deverão respeitar o prazo de interstício de 6 meses, conforme estabelece o artigo 6º da referida lei, a contar da data da dispensa, exoneração, destituição, demissão ou aposentadoria do servidor até a data de assinatura do contrato.",
+    "approver": "aline.santana,andrea.bolzon,brenda.felix,carolina.parisotto,kalyandra.leite,livia.nogueira,livia.silva,michelle.santos,rosana.tomazini",
+    "comments": "TR revisado e validado pelo PNUD",
+    "created": "2026-12-08T10:31:09.7655219",
+    "canApprove": false,
+    "statusDescription": "Aprovada",
+    "fonte": "pnud",
+    "url_externo": "https://parceiros.undp.org.br/opportunities"
+  },
+  {
+    "id": "unesco:4c7ca75c-08ac-4298-e0c3-08df5072fc1d",
+    "title": "914BRZ1155 - EDITAL Nº 65/2026 - 1 vaga - Consultor Individual",
+    "description": "Consultoria especializada para subsidiar tecnicamente a SECADI na elaboração de documentos técnicos sobre trauma, luto, primeiros cuidados psicológicos, impactos psicossociais das emergências",
+    "comments": "",
+    "startDate": "2026-12-08T00:00:00",
+    "endDate": "2026-12-14T00:00:00",
+    "local": "",
+    "receivingEmail": "",
+    "statusDescription": "Ongoing",
+    "created": "2026-12-08T00:00:00",
+    "torid": "unesco:4c7ca75c-08ac-4298-e0c3-08df5072fc1d",
+    "fonte": "unesco",
+    "orgao_parceiro": "UNESCO",
+    "url_externo": "https://roster.brasilia.unesco.org/app/selection-process-list",
+    "tor_urls": [
+      "https://apiroster.brasilia.unesco.org/api/public/download/29f8ee95-46d8-4712-7140-08df51259097"
+    ]
+  },
+  {
     "id": 1612,
     "torid": 146511,
     "createdBy": "lucas.pinto",
@@ -739,7 +777,7 @@
     "description": "Consultoria técnica especializada em gestão de projetos aplicada a facilities e administração predial para apoiar a estruturação, o monitoramento, a governança e a consolidação da cultura de gestão de projetos no âmbito da Coordenadoria Geral de Suporte Administrativo (COGESPA), considerando os projetos estratégicos e complementares relacionados à administração predial, zeladoria, patrimônio e infraestrutura física das unidades da rede estadual de ensino",
     "comments": "R$ 133.000,00",
     "startDate": "2026-11-19",
-    "endDate": "2026-11-30",
+    "endDate": "2026-12-09",
     "local": "São Paulo - SP",
     "receivingEmail": "ugp@educacao.sp.gov.br",
     "statusDescription": "En evaluación",
