@@ -1,5 +1,24 @@
 [
   {
+    "id": 1621,
+    "torid": 146528,
+    "createdBy": "maristela.gois",
+    "title": "Edital n° 04/2026 - Realização de estudo técnico aplicado sobre a Rede Pró-Vida e as condições intitucionais para a estruturação e implementação de políticas de qualidade de vida no trabalho nas instituições de Segurança Pública",
+    "startDate": "2026-12-10T03:00:00",
+    "endDate": "2026-12-31T03:00:00",
+    "local": "Home-based",
+    "receivingEmail": "prodocbra016@mj.gov.br",
+    "enabled": true,
+    "description": "Contratação de 2 (dois) consultores especializados, em caráter individual, com escopos, responsabilidades e produtos próprios, complementares e não hierarquizados, para a realização de Estudo Técnico Aplicado estruturado em dois eixos temáticos: (i) análise da estruturação, do funcionamento, da governança e da capacidade de articulação da Rede Pró-Vida; e (ii) análise das capacidades institucionais das Instituições de Segurança Pública (ISP) para a estruturação e implementação de políticas, programas e ações de Qualidade de Vida no Trabalho (QVT), incluindo a identificação de níveis de estruturação e maturidade, lacunas e fatores críticos.",
+    "approver": "aline.santana,brenda.felix,carolina.parisotto,edna.pereira@undp.org,hgo,isabella.moura,kalyandra.leite,livia.nogueira,livia.silva,rosana.tomazini",
+    "comments": "TR 146528, RC UNDP-BRA1012359, no valor de R$ 120.000,00 cada consultor. 2 vagas. Analisado e aprovado.",
+    "created": "2026-12-04T17:50:04.1112872",
+    "canApprove": false,
+    "statusDescription": "Aprovada",
+    "fonte": "pnud",
+    "url_externo": "https://parceiros.undp.org.br/opportunities"
+  },
+  {
     "id": 1622,
     "torid": 146518,
     "createdBy": "ana.correia",
@@ -5481,7 +5500,9 @@
       "https://oei.int/wp-content/uploads/2026/08/contrarazoes-instituto-veredas.pdf",
       "https://oei.int/wp-content/uploads/2026/08/contrarrazoes-js-brasil-13125-2026-oei-mdhc.pdf",
       "https://oei.int/wp-content/uploads/2026/08/decisao-de-recurso-jsbrasil-13125-2026-oei-mdhc.pdf",
-      "https://oei.int/wp-content/uploads/2026/08/decisao-de-recurso-instituto-veredas-13125-2026-oei-mdhc.pdf"
+      "https://oei.int/wp-content/uploads/2026/08/decisao-de-recurso-instituto-veredas-13125-2026-oei-mdhc.pdf",
+      "https://oei.int/wp-content/uploads/2026/08/relatorio-de-avaliacao-propostas-tecnicas-apos-decisao-dos-recursos-13125-2026-oei-mdhc.pdf",
+      "https://oei.int/wp-content/uploads/2026/08/informacao-sesao-abertura-documentacao-de-habilitacao-13125-2026-oei-mdhc.pdf"
     ]
   },
   {

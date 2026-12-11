@@ -15352,5 +15352,47 @@
     "descricao": "Consultoria especializada para subsidiar tecnicamente a SECADI na elaboração de documentos técnicos sobre trauma, luto, primeiros cuidados psicológicos, impactos psicossociais das emergências",
     "local": "",
     "data_fim": "2026-12-14"
+  },
+  {
+    "torid": "146528",
+    "graduacao": [],
+    "graduacao_desejavel": [],
+    "pos_graduacao": false,
+    "pos_graduacao_desejavel": false,
+    "mestrado": false,
+    "mestrado_desejavel": false,
+    "doutorado": false,
+    "doutorado_desejavel": false,
+    "experiencia_exigida": false,
+    "anos_experiencia": null,
+    "experiencia_outro_criterio": null,
+    "anos_experiencia_desejavel": null,
+    "ferramentas": [],
+    "ferramentas_desejaveis": [],
+    "idiomas": [],
+    "idiomas_desejaveis": [],
+    "certificacoes": [],
+    "certificacoes_desejaveis": [],
+    "valor": "18.000,00",
+    "area_principal": "",
+    "requisitos_obrigatorios": [
+      "•formação acadêmica: graduação concluída em administração, administração pública, gestão",
+      "pública ou área correlata ao objeto do respectivo eixo de atuação, cuja pertinência deverá ser demonstrada",
+      "em relação aos campos temáticos e às atividades previstas neste termo de referência. para fins de análise",
+      "da correlação da formação acadêmica, poderão ser consideradas, entre outras, as seguintes áreas: a) vaga",
+      "1 – eixo 1 – rede pró-vida: gestão de políticas públicas, ciências sociais, sociologia, ciência política,"
+    ],
+    "requisitos_desejaveis": [],
+    "entregaveis": [
+      "Plano de Trabalho e Referencial Metodológico - deverá apresentar Plano de Trabalho próprio, contendo o planejamento das atividades e os procedimentos que serão utilizados para realizar a pesquisa e elaborar os produtos subsequentes;",
+      "Análise Diagnóstica da Rede Pró-Vida - governança, articulação, participação, cooperação, institucionalização e sustentabilidade;",
+      "Modelos de referência, instrumentos técnico-metodológicos para análise, orientação e fortalecimento da Rede; e",
+      "Relatório Final do Estudo e Consolidação dos referenciais, instrumentos e materiais técnico-metodológicos"
+    ],
+    "competencias": [],
+    "titulo": "Edital n° 04/2026 - Realização de estudo técnico aplicado sobre a Rede Pró-Vida e as condições intitucionais para a estruturação e implementação de políticas de qualidade de vida no trabalho nas instituições de Segurança Pública",
+    "descricao": "Contratação de 2 (dois) consultores especializados, em caráter individual, com escopos, responsabilidades e produtos próprios, complementares e não hierarquizados, para a realização de Estudo Técnico Aplicado estruturado em dois eixos temáticos: (i) análise da estruturação, do funcionamento, da governança e da capacidade de articulação da Rede Pró-Vida; e (ii) análise das capacidades institucionais das Instituições de Segurança Pública (ISP) para a estruturação e implementação de políticas, programas e ações de Qualidade de Vida no Trabalho (QVT), incluindo a identificação de níveis de estruturação e maturidade, lacunas e fatores críticos.",
+    "local": "Home-based",
+    "data_fim": "2026-12-31"
   }
 ]
