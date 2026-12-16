@@ -547,7 +547,7 @@
     "description": "Consultoria técnica especializada para o desenvolvimento de diagnósticos, metodologias e estratégias voltadas ao fortalecimento da comunicação institucional do FNDE, com foco no mapeamento de fluxos.",
     "comments": "",
     "startDate": "2026-12-07T00:00:00",
-    "endDate": "2026-12-11T00:00:00",
+    "endDate": "2026-12-16T00:00:00",
     "local": "",
     "receivingEmail": "",
     "statusDescription": "Ongoing",
@@ -557,7 +557,8 @@
     "orgao_parceiro": "UNESCO",
     "url_externo": "https://roster.brasilia.unesco.org/app/selection-process-list",
     "tor_urls": [
-      "https://apiroster.brasilia.unesco.org/api/public/download/496e01b1-e62f-49dc-7122-08df51259097"
+      "https://apiroster.brasilia.unesco.org/api/public/download/496e01b1-e62f-49dc-7122-08df51259097",
+      "https://apiroster.brasilia.unesco.org/api/public/download/733aec22-228d-4a27-8a18-08df59dcc619"
     ]
   },
   {
@@ -5914,7 +5915,8 @@
       "https://oei.int/wp-content/uploads/2026/08/decisao-de-recurso-instituto-veredas-13126-2026-oei-mdhc.pdf",
       "https://oei.int/wp-content/uploads/2026/08/decisao-de-recurso-tree-consultoria-13126-2026-oei-mdhc.pdf",
       "https://oei.int/wp-content/uploads/2026/08/relatorio-de-avaliacao-propostas-tecnicas-e-de-precos-apos-decisao-de-recursos-1-13126-2026-oei-mdhc.pdf",
-      "https://oei.int/wp-content/uploads/2026/08/informacao-aos-licitantes-abertura-envelope-habilitacao-13126-2026-oei-mdhc.pdf"
+      "https://oei.int/wp-content/uploads/2026/08/informacao-aos-licitantes-abertura-envelope-habilitacao-13126-2026-oei-mdhc.pdf",
+      "https://oei.int/wp-content/uploads/2026/08/ata-de-abertura-do-envelope-3-documentos-de-habilitacao-13126-2026-oei-mdhc.pdf"
     ]
   },
   {
