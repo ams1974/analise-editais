@@ -1,5 +1,24 @@
 [
   {
+    "id": "unesco:86f7ffdf-8f24-42b7-416a-08df546b3109",
+    "title": "914BRZ1155 - EDITAL Nº 68/2026 - 1 vaga - Consultor Individual",
+    "description": "Consultoria especializada para realizar estudos e análises voltados ao fortalecimento das políticas de Educação das Relações Étnico-Raciais, Educação Escolar Indígena e de Educação Escolar Quilombola ",
+    "comments": "",
+    "startDate": "2026-12-17T00:00:00",
+    "endDate": "2026-12-22T00:00:00",
+    "local": "",
+    "receivingEmail": "",
+    "statusDescription": "Ongoing",
+    "created": "2026-12-17T00:00:00",
+    "torid": "unesco:86f7ffdf-8f24-42b7-416a-08df546b3109",
+    "fonte": "unesco",
+    "orgao_parceiro": "UNESCO",
+    "url_externo": "https://roster.brasilia.unesco.org/app/selection-process-list",
+    "tor_urls": [
+      "https://apiroster.brasilia.unesco.org/api/public/download/ab131b69-a270-4c62-d4cc-08df5517f397"
+    ]
+  },
+  {
     "id": "unesco:e89eab26-2900-4256-b6dc-08df520ab525",
     "title": "914BRZ1160 - Edital 35/2026 - 01 vaga - Consultor Individual",
     "description": "Consultoria técnica para elaboração de materiais didáticos inéditos de Redação e Leitura (6º ao 9º ano do Ensino Fundamental) no âmbito do Projeto VOAR.",

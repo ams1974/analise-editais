@@ -16379,5 +16379,55 @@
     "descricao": "Contratar profissional especialista para apoiar tecnicamente a gestão de projetos e iniciativas no âmbito do Programa de Cooperação entre a OEI e o Ministério da Cultura, por meio da realização de levantamentos e estudos sobre práticas, experiências e referenciais de gestão de iniciativas culturais e educacionais, com vistas à proposição de referencial que oriente estados e municípios na implementação integrada de políticas culturais e educacionais.",
     "local": "Brasília - DF",
     "data_fim": "2026-12-20"
+  },
+  {
+    "torid": "unesco:86f7ffdf-8f24-42b7-416a-08df546b3109",
+    "graduacao": [],
+    "graduacao_desejavel": [],
+    "pos_graduacao": false,
+    "pos_graduacao_desejavel": false,
+    "mestrado": false,
+    "mestrado_desejavel": false,
+    "doutorado": true,
+    "doutorado_desejavel": false,
+    "experiencia_exigida": true,
+    "anos_experiencia": 5,
+    "experiencia_outro_criterio": null,
+    "anos_experiencia_desejavel": null,
+    "ferramentas": [],
+    "ferramentas_desejaveis": [],
+    "idiomas": [],
+    "idiomas_desejaveis": [],
+    "certificacoes": [],
+    "certificacoes_desejaveis": [],
+    "valor": null,
+    "area_principal": "",
+    "requisitos_obrigatorios": [
+      "os candidatos que não atenderem aos critérios mínimos obrigatórios de qualificação não serão",
+      "considerados elegíveis nas etapas subsequentes deste processo seletivo.",
+      "5.1.1. formação acadêmica",
+      "• doutorado em áreas de administração pública e governo, ciências humanas e/ou sociais",
+      "aplicadas, com diploma reconhecido pelo mec.",
+      "5.1.2. experiência profissional comprovada (anos/período)",
+      "• experiência profissional mínima de 5 anos em atividades de produção de conhecimento e",
+      "análises, advocacy, formulação ou realização de pesquisa aplicada em gestão pública ou educação."
+    ],
+    "requisitos_desejaveis": [
+      "• experiência com a produção de materiais e documentos sobre política e governança educacional",
+      "e instrumentos de apoio às redes de ensino.",
+      "5.3 habilidades e competências",
+      "• conhecimento aprofundado em política educacional brasileira, com ênfase em questões",
+      "federativas e de governança educacional.",
+      "• conhecimento de políticas sociais brasileiras e sistemas de políticas públicas.",
+      "• conhecimento de federalismo e relações intergovernamentais."
+    ],
+    "entregaveis": [
+      "Documento técnico Atividade 1.1: Realizar levantamento e contendo estudo analítico e análise do marco normativo, da sistematização do marco normativo, da produção técnico-científica, das produção técnico-científica e das políticas, programas e iniciativas"
+    ],
+    "competencias": [],
+    "titulo": "914BRZ1155 - EDITAL Nº 68/2026 - 1 vaga - Consultor Individual",
+    "descricao": "Consultoria especializada para realizar estudos e análises voltados ao fortalecimento das políticas de Educação das Relações Étnico-Raciais, Educação Escolar Indígena e de Educação Escolar Quilombola ",
+    "local": "",
+    "data_fim": "2026-12-22"
   }
 ]
