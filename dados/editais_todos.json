@@ -1,5 +1,24 @@
 [
   {
+    "id": "unesco:d94bc0a4-038b-4199-e77e-08df5a951225",
+    "title": "914BRZ1156– Edital 10/2026 – Consultor individual ",
+    "description": "Consultoria para subsidiar o planejamento, desenvolvimento, acompanhamento, monitoramento e avaliação de formação de membros de conselhos e fóruns de educação.",
+    "comments": "",
+    "startDate": "2026-12-18T00:00:00",
+    "endDate": "2026-12-22T00:00:00",
+    "local": "",
+    "receivingEmail": "",
+    "statusDescription": "Ongoing",
+    "created": "2026-12-18T00:00:00",
+    "torid": "unesco:d94bc0a4-038b-4199-e77e-08df5a951225",
+    "fonte": "unesco",
+    "orgao_parceiro": "UNESCO",
+    "url_externo": "https://roster.brasilia.unesco.org/app/selection-process-list",
+    "tor_urls": [
+      "https://apiroster.brasilia.unesco.org/api/public/download/743357fd-af23-401b-f700-08df5b6c0237"
+    ]
+  },
+  {
     "id": "unesco:86f7ffdf-8f24-42b7-416a-08df546b3109",
     "title": "914BRZ1155 - EDITAL Nº 68/2026 - 1 vaga - Consultor Individual",
     "description": "Consultoria especializada para realizar estudos e análises voltados ao fortalecimento das políticas de Educação das Relações Étnico-Raciais, Educação Escolar Indígena e de Educação Escolar Quilombola ",
