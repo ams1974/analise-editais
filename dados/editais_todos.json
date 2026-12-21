@@ -1,5 +1,214 @@
 [
   {
+    "id": "unesco:07c1474c-1652-4ca0-4167-08df546b3109",
+    "title": "914BRZ3062 - Edital 07/2026 - 1 vaga - Consultor individual – Antropólogo Referências",
+    "description": "Consultor",
+    "comments": "",
+    "startDate": "2026-12-21T00:00:00",
+    "endDate": "2027-01-07T00:00:00",
+    "local": "",
+    "receivingEmail": "",
+    "statusDescription": "Ongoing",
+    "created": "2026-12-21T00:00:00",
+    "torid": "unesco:07c1474c-1652-4ca0-4167-08df546b3109",
+    "fonte": "unesco",
+    "orgao_parceiro": "UNESCO",
+    "url_externo": "https://roster.brasilia.unesco.org/app/selection-process-list",
+    "tor_urls": [
+      "https://apiroster.brasilia.unesco.org/api/public/download/9be42999-8d5b-430a-7158-08df5abd4a1f"
+    ]
+  },
+  {
+    "id": "unesco:95bcfa90-afef-4090-e77c-08df5a951225",
+    "title": "914BRZ1166 - Edital nº 09.2026 - 01 vaga - Consultor Individual",
+    "description": "Consultoria especializada desenvolver, testar e avaliar proposta de formação continuada piloto, na Metodologia de Formação de Formadores (Training of Trainers – ToT, em inglês)",
+    "comments": "",
+    "startDate": "2026-12-21T00:00:00",
+    "endDate": "2026-12-30T00:00:00",
+    "local": "",
+    "receivingEmail": "",
+    "statusDescription": "Ongoing",
+    "created": "2026-12-21T00:00:00",
+    "torid": "unesco:95bcfa90-afef-4090-e77c-08df5a951225",
+    "fonte": "unesco",
+    "orgao_parceiro": "UNESCO",
+    "url_externo": "https://roster.brasilia.unesco.org/app/selection-process-list",
+    "tor_urls": [
+      "https://apiroster.brasilia.unesco.org/api/public/download/ebdc8a7a-761e-4ad3-2cf6-08df5b79082b"
+    ]
+  },
+  {
+    "id": "unesco:3dde730e-038c-443a-e77f-08df5a951225",
+    "title": "914BRZ1166 - Edital nº 10.2026 - 01 vaga - Consultor Individual",
+    "description": "Consultoria especializada em Educação, para propor insumos técnicos a coordenadores, gestores e docentes e equipes multiprofissionais, com foco em acolhimento, busca ativa e permanência escolar.",
+    "comments": "",
+    "startDate": "2026-12-21T00:00:00",
+    "endDate": "2026-12-30T00:00:00",
+    "local": "",
+    "receivingEmail": "",
+    "statusDescription": "Ongoing",
+    "created": "2026-12-21T00:00:00",
+    "torid": "unesco:3dde730e-038c-443a-e77f-08df5a951225",
+    "fonte": "unesco",
+    "orgao_parceiro": "UNESCO",
+    "url_externo": "https://roster.brasilia.unesco.org/app/selection-process-list",
+    "tor_urls": [
+      "https://apiroster.brasilia.unesco.org/api/public/download/49462f30-a9d8-48b3-2d11-08df5b79082b"
+    ]
+  },
+  {
+    "id": "unesco:2ed6d171-be3c-4700-e780-08df5a951225",
+    "title": "914BRZ1166 - Edital nº 11.2026 - 01 vaga - Consultor Individual",
+    "description": "Especialista em Educação, com foco metodologias ativas voltadas ao letramento em língua portuguesa e matemática, para equipe dos Anos Iniciais de EJA ",
+    "comments": "",
+    "startDate": "2026-12-21T00:00:00",
+    "endDate": "2026-12-30T00:00:00",
+    "local": "",
+    "receivingEmail": "",
+    "statusDescription": "Ongoing",
+    "created": "2026-12-21T00:00:00",
+    "torid": "unesco:2ed6d171-be3c-4700-e780-08df5a951225",
+    "fonte": "unesco",
+    "orgao_parceiro": "UNESCO",
+    "url_externo": "https://roster.brasilia.unesco.org/app/selection-process-list",
+    "tor_urls": [
+      "https://apiroster.brasilia.unesco.org/api/public/download/d3a1f470-dddc-4224-2d1a-08df5b79082b"
+    ]
+  },
+  {
+    "id": "unesco:56e3e481-b59e-4fd3-e782-08df5a951225",
+    "title": "914BRZ1166 - Edital nº 13.2026 - 01 vaga - Consultor Individual",
+    "description": "Consultoria especializada em Gestão Educacional com foco em autoavaliação institucional participativa ",
+    "comments": "",
+    "startDate": "2026-12-21T00:00:00",
+    "endDate": "2026-12-30T00:00:00",
+    "local": "",
+    "receivingEmail": "",
+    "statusDescription": "Ongoing",
+    "created": "2026-12-21T00:00:00",
+    "torid": "unesco:56e3e481-b59e-4fd3-e782-08df5a951225",
+    "fonte": "unesco",
+    "orgao_parceiro": "UNESCO",
+    "url_externo": "https://roster.brasilia.unesco.org/app/selection-process-list",
+    "tor_urls": [
+      "https://apiroster.brasilia.unesco.org/api/public/download/dd059dac-bb24-46bc-7b6d-08df5c6c2b0b"
+    ]
+  },
+  {
+    "id": "unesco:0c189253-ce50-4684-e783-08df5a951225",
+    "title": "914BRZ1166 - Edital nº 14.2026 - 01 vaga - Consultor Individual",
+    "description": "Consultoria especializada em Tecnologias Educacionais e Inteligência Artificial, com foco em letramento digital crítico e uso pedagógico, ético e seguro de IA em escolas e redes de ensino",
+    "comments": "",
+    "startDate": "2026-12-21T00:00:00",
+    "endDate": "2026-12-30T00:00:00",
+    "local": "",
+    "receivingEmail": "",
+    "statusDescription": "Ongoing",
+    "created": "2026-12-21T00:00:00",
+    "torid": "unesco:0c189253-ce50-4684-e783-08df5a951225",
+    "fonte": "unesco",
+    "orgao_parceiro": "UNESCO",
+    "url_externo": "https://roster.brasilia.unesco.org/app/selection-process-list",
+    "tor_urls": [
+      "https://apiroster.brasilia.unesco.org/api/public/download/44167f0e-8815-47c4-7b78-08df5c6c2b0b"
+    ]
+  },
+  {
+    "id": "unesco:04899d1f-2a92-4abc-e784-08df5a951225",
+    "title": "914BRZ1166 - Edital nº 15.2026 - 01 vaga - Consultor Individual",
+    "description": "Consultoria especializada em Comunicação para elaborar abordagem voltada à comunicação não violenta para a mediação de conflitos e a prevenção do estresse ocupacional ",
+    "comments": "",
+    "startDate": "2026-12-21T00:00:00",
+    "endDate": "2026-12-30T00:00:00",
+    "local": "",
+    "receivingEmail": "",
+    "statusDescription": "Ongoing",
+    "created": "2026-12-21T00:00:00",
+    "torid": "unesco:04899d1f-2a92-4abc-e784-08df5a951225",
+    "fonte": "unesco",
+    "orgao_parceiro": "UNESCO",
+    "url_externo": "https://roster.brasilia.unesco.org/app/selection-process-list",
+    "tor_urls": [
+      "https://apiroster.brasilia.unesco.org/api/public/download/a3c4eeb8-7772-4cb4-7b7c-08df5c6c2b0b"
+    ]
+  },
+  {
+    "id": "unesco:3401d983-53c2-457f-e785-08df5a951225",
+    "title": "914BRZ1166 - Edital nº 16.2026 - 01 vaga - Consultor Individual",
+    "description": "Especialista em Educação Inclusiva, Diversidade e Direitos Humanos, com foco em acessibilidade pedagógica, práticas antidiscriminatórias e valorização da diversidade,",
+    "comments": "",
+    "startDate": "2026-12-21T00:00:00",
+    "endDate": "2026-12-30T00:00:00",
+    "local": "",
+    "receivingEmail": "",
+    "statusDescription": "Ongoing",
+    "created": "2026-12-21T00:00:00",
+    "torid": "unesco:3401d983-53c2-457f-e785-08df5a951225",
+    "fonte": "unesco",
+    "orgao_parceiro": "UNESCO",
+    "url_externo": "https://roster.brasilia.unesco.org/app/selection-process-list",
+    "tor_urls": [
+      "https://apiroster.brasilia.unesco.org/api/public/download/0597292f-be9d-4b79-7b85-08df5c6c2b0b"
+    ]
+  },
+  {
+    "id": "unesco:24f6fc11-dca7-4289-a97a-08df5acb9cd4",
+    "title": "Projeto 914BRZ3051 - EDITAL 28/2026 (REPUBLICAÇÃO)",
+    "description": "Especialista em realizar estudo e avaliação dos resultados e impactos do Serviço de Convivência e Fortalecimento de Vínculos (SCFV).",
+    "comments": "",
+    "startDate": "2026-12-21T00:00:00",
+    "endDate": "2026-12-25T00:00:00",
+    "local": "",
+    "receivingEmail": "",
+    "statusDescription": "Ongoing",
+    "created": "2026-12-21T00:00:00",
+    "torid": "unesco:24f6fc11-dca7-4289-a97a-08df5acb9cd4",
+    "fonte": "unesco",
+    "orgao_parceiro": "UNESCO",
+    "url_externo": "https://roster.brasilia.unesco.org/app/selection-process-list",
+    "tor_urls": [
+      "https://apiroster.brasilia.unesco.org/api/public/download/a3b708ab-9b4b-4579-8e9d-08df5ac6faa6"
+    ]
+  },
+  {
+    "id": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-minc-cv-2026-tr13528",
+    "title": "Contratação de consultor na Modalidade PRODUTO PROJETO MINC-CV-2026 – TR13528",
+    "description": "Contratar profissional especialista para elaborar estudos técnico-analíticos e referenciais metodológicos voltados ao fortalecimento da governança interinstitucional entre as áreas de cultura e de educação, com foco nos espaços de pactuação, nos instrumentos de cooperação e na harmonização normativa, de modo a apoiar estados e municípios na gestão integrada dessas políticas.",
+    "comments": "R$ 180.000,00",
+    "startDate": "2026-12-21",
+    "endDate": "2026-12-26",
+    "local": "Brasília - DF",
+    "receivingEmail": "selecao.bra@oei.int",
+    "statusDescription": "En evaluación",
+    "created": "2026-12-21",
+    "torid": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-minc-cv-2026-tr13528",
+    "fonte": "oei",
+    "orgao_parceiro": "OEI",
+    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-na-modalidade-produto-projeto-minc-cv-2026-tr13528/",
+    "tor_urls": [
+      "https://oei.int/wp-content/uploads/2026/12/termo-de-referencia-tr13528.pdf"
+    ]
+  },
+  {
+    "id": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-minc-cv-2026-tr13526",
+    "title": "Contratação de consultor na Modalidade PRODUTO PROJETO MINC-CV-2026 – TR13526",
+    "description": "Contratar profissional especialista para elaborar estudos e subsídios técnicos sobre governança, segurança e qualidade das informações utilizadas na gestão de iniciativas culturais e educacionais, com vistas à proposição de parâmetros e orientações que apoiem estados e municípios na organização e na proteção de suas bases de dados.",
+    "comments": "R$ 176.000,00",
+    "startDate": "2026-12-21",
+    "endDate": "2026-12-26",
+    "local": "Brasília - DF",
+    "receivingEmail": "selecao.bra@oei.int",
+    "statusDescription": "En evaluación",
+    "created": "2026-12-21",
+    "torid": "oei:contratacao-de-consultor-na-modalidade-produto-projeto-minc-cv-2026-tr13526",
+    "fonte": "oei",
+    "orgao_parceiro": "OEI",
+    "url_externo": "https://oei.int/oficinas/brasil/contrataciones/contratacao-de-consultor-na-modalidade-produto-projeto-minc-cv-2026-tr13526/",
+    "tor_urls": [
+      "https://oei.int/wp-content/uploads/2026/12/termo-de-referencia-tr13526.pdf"
+    ]
+  },
+  {
     "id": "unesco:d94bc0a4-038b-4199-e77e-08df5a951225",
     "title": "914BRZ1156– Edital 10/2026 – Consultor individual ",
     "description": "Consultoria para subsidiar o planejamento, desenvolvimento, acompanhamento, monitoramento e avaliação de formação de membros de conselhos e fóruns de educação.",
@@ -965,7 +1174,8 @@
       "https://oei.int/wp-content/uploads/2026/11/edital-licitacao-no-13360-oei-funai-aecid-republicacao.pdf",
       "https://oei.int/wp-content/uploads/2026/11/link-para-licitacao-no-13360-2026-republicacao.pdf",
       "https://oei.int/wp-content/uploads/2026/11/errata-i-13360-2026-oei-funai-aecid.pdf",
-      "https://oei.int/wp-content/uploads/2026/11/resposta-a-pedido-de-esclarecimento-01-13360-2026-oei-funai-aecid.pdf"
+      "https://oei.int/wp-content/uploads/2026/11/resposta-a-pedido-de-esclarecimento-01-13360-2026-oei-funai-aecid.pdf",
+      "https://oei.int/wp-content/uploads/2026/11/resposta-a-pedido-de-esclarecimento-no-02-13360-2026.pdf"
     ]
   },
   {
@@ -5954,7 +6164,8 @@
       "https://oei.int/wp-content/uploads/2026/08/decisao-de-recurso-tree-consultoria-13126-2026-oei-mdhc.pdf",
       "https://oei.int/wp-content/uploads/2026/08/relatorio-de-avaliacao-propostas-tecnicas-e-de-precos-apos-decisao-de-recursos-1-13126-2026-oei-mdhc.pdf",
       "https://oei.int/wp-content/uploads/2026/08/informacao-aos-licitantes-abertura-envelope-habilitacao-13126-2026-oei-mdhc.pdf",
-      "https://oei.int/wp-content/uploads/2026/08/ata-de-abertura-do-envelope-3-documentos-de-habilitacao-13126-2026-oei-mdhc.pdf"
+      "https://oei.int/wp-content/uploads/2026/08/ata-de-abertura-do-envelope-3-documentos-de-habilitacao-13126-2026-oei-mdhc.pdf",
+      "https://oei.int/wp-content/uploads/2026/08/despacho-de-adjudicacao-e-homologacao-concorrencia-no-13126-2026-oei-mdhc.pdf"
     ]
   },
   {
