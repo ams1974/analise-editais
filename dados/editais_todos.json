@@ -1,5 +1,63 @@
 [
   {
+    "id": 1616,
+    "torid": 146516,
+    "createdBy": "ana.correia",
+    "title": "Contratação de consultoria técnica especializada em matéria de defesa da concorrência para a elaboração de estudo prospectivo destinado a subsidiar a preparação do novo Guia de Atos de Concentração Horizontais.",
+    "startDate": "2026-12-22T03:00:00",
+    "endDate": "2027-01-08T03:00:00",
+    "local": "Brasília - DF ou remoto.",
+    "receivingEmail": "prodoc@cade.gov.br",
+    "enabled": true,
+    "description": "O candidato que não enviar proposta de projeto ou enviar o currículo com informações incompletas será eliminado.\r\n\r\nOs interessados em participar do certame devem encaminhar curriculum vitae para prodoc@cade.gov.br até 15 dias após a divulgação da oportunidade no portal de parceiros do PNUD, conforme orientações estabelecidas neste Termo de Referência. Favor indicar no campo “assunto” o código: Guia de Atos de Concentração Horizontais – [nome do candidato].\r\n\r\nAs entrevistas serão agendadas pela equipe do CADE. Somente candidatos pré-selecionados serão convocados. Os custos para a entrevista serão arcados pelo candidato. Caso o candidato não resida no Distrito Federal, a entrevista poderá ser realizada por videoconferência. Para os candidatos residentes no Distrito Federal, a entrevista poderá ser realizada na sede do Cade ou por videoconferência.\r\n\r\nSerão automaticamente desclassificados os candidatos que não possuam a qualificação profissional mínima prevista no Termo de Referência, bem como os candidatos que não comparecerem à entrevista.\r\n\r\nOs comprovantes da qualificação profissional e fluência em inglês do candidato deverão ser entregues após a entrevista, em data a ser definida, sob pena de desclassificação.",
+    "approver": "aline.santana,andrea.bolzon,brenda.felix,carolina.parisotto,kalyandra.leite,livia.nogueira,livia.silva,michelle.santos,rosana.tomazini",
+    "comments": "Observações do(a) PA: O TR 146516 refletido na RC UNDP-BRA-1012252. O valor é R$ 90.000,00.  O TR foi analisado, previamente, pela gerente e pela assistente, e atende ao tempo de vigência do projeto.",
+    "created": "2026-12-02T16:20:56.8520816",
+    "canApprove": false,
+    "statusDescription": "Aprovada",
+    "fonte": "pnud",
+    "url_externo": "https://parceiros.undp.org.br/opportunities"
+  },
+  {
+    "id": "unesco:908edd72-39d7-4cda-6422-08df5c4ae642",
+    "title": "914BRZ1159 - Publicação Edital 45/2026 - 1 vaga - Consultor Individual",
+    "description": "Consultoria especializada para apoiar tecnicamente a SEB/MEC na organização, sistematização e acompanhamento de sua carteira de políticas, programas, projetos e ações no âmbito do PNE.",
+    "comments": "",
+    "startDate": "2026-12-22T00:00:00",
+    "endDate": "2026-12-31T00:00:00",
+    "local": "",
+    "receivingEmail": "",
+    "statusDescription": "Ongoing",
+    "created": "2026-12-22T00:00:00",
+    "torid": "unesco:908edd72-39d7-4cda-6422-08df5c4ae642",
+    "fonte": "unesco",
+    "orgao_parceiro": "UNESCO",
+    "url_externo": "https://roster.brasilia.unesco.org/app/selection-process-list",
+    "tor_urls": [
+      "https://apiroster.brasilia.unesco.org/api/public/download/43baa121-75ff-41ff-7bbd-08df5c6c2b0b",
+      "https://apiroster.brasilia.unesco.org/api/public/download/0df5b1f0-0f9a-4ae3-7bbf-08df5c6c2b0b"
+    ]
+  },
+  {
+    "id": "unesco:dc89a6dc-0830-4547-e786-08df5a951225",
+    "title": "914BRZ3061 - EDITAL Nº 18/2026 - REPUBLICAÇÃO - 01 VAGA - CONSULTOR INDIVIDUAL",
+    "description": "Graduação completa em Ciências Sociais, Ciência Política, Sociologia, Economia, Administração, Administração Pública, Políticas Públicas, Gestão Pública, Estatística, Demografia ou Serviço Social,",
+    "comments": "",
+    "startDate": "2026-12-22T00:00:00",
+    "endDate": "2026-12-27T00:00:00",
+    "local": "",
+    "receivingEmail": "",
+    "statusDescription": "Ongoing",
+    "created": "2026-12-22T00:00:00",
+    "torid": "unesco:dc89a6dc-0830-4547-e786-08df5a951225",
+    "fonte": "unesco",
+    "orgao_parceiro": "UNESCO",
+    "url_externo": "https://roster.brasilia.unesco.org/app/selection-process-list",
+    "tor_urls": [
+      "https://apiroster.brasilia.unesco.org/api/public/download/abc25404-4cda-427c-8e95-08df5ac6faa6"
+    ]
+  },
+  {
     "id": "unesco:07c1474c-1652-4ca0-4167-08df546b3109",
     "title": "914BRZ3062 - Edital 07/2026 - 1 vaga - Consultor individual – Antropólogo Referências",
     "description": "Consultor",
@@ -807,25 +865,6 @@
       "https://apiroster.brasilia.unesco.org/api/public/download/496e01b1-e62f-49dc-7122-08df51259097",
       "https://apiroster.brasilia.unesco.org/api/public/download/733aec22-228d-4a27-8a18-08df59dcc619"
     ]
-  },
-  {
-    "id": 1616,
-    "torid": 146516,
-    "createdBy": "ana.correia",
-    "title": "Contratação de consultoria técnica especializada em matéria de defesa da concorrência para a elaboração de estudo prospectivo destinado a subsidiar a preparação do novo Guia de Atos de Concentração Horizontais.",
-    "startDate": "2026-12-04T03:00:00",
-    "endDate": "2026-12-20T03:00:00",
-    "local": "Brasília - DF ou remoto.",
-    "receivingEmail": "prodoc@cade.gov.br",
-    "enabled": true,
-    "description": "O candidato que não enviar proposta de projeto ou enviar o currículo com informações incompletas será eliminado.\r\n\r\nOs interessados em participar do certame devem encaminhar curriculum vitae para prodoc@cade.gov.br até 15 dias após a divulgação da oportunidade no portal de parceiros do PNUD, conforme orientações estabelecidas neste Termo de Referência. Favor indicar no campo “assunto” o código: Guia de Atos de Concentração Horizontais – [nome do candidato].\r\n\r\nAs entrevistas serão agendadas pela equipe do CADE. Somente candidatos pré-selecionados serão convocados. Os custos para a entrevista serão arcados pelo candidato. Caso o candidato não resida no Distrito Federal, a entrevista poderá ser realizada por videoconferência. Para os candidatos residentes no Distrito Federal, a entrevista poderá ser realizada na sede do Cade ou por videoconferência.\r\n\r\nSerão automaticamente desclassificados os candidatos que não possuam a qualificação profissional mínima prevista no Termo de Referência, bem como os candidatos que não comparecerem à entrevista.\r\n\r\nOs comprovantes da qualificação profissional e fluência em inglês do candidato deverão ser entregues após a entrevista, em data a ser definida, sob pena de desclassificação.",
-    "approver": "aline.santana,andrea.bolzon,brenda.felix,carolina.parisotto,kalyandra.leite,livia.nogueira,livia.silva,michelle.santos,rosana.tomazini",
-    "comments": "Observações do(a) PA: O TR 146516 refletido na RC UNDP-BRA-1012252. O valor é R$ 90.000,00.  O TR foi analisado, previamente, pela gerente e pela assistente, e atende ao tempo de vigência do projeto.",
-    "created": "2026-12-02T16:20:56.8520816",
-    "canApprove": false,
-    "statusDescription": "Aprovada",
-    "fonte": "pnud",
-    "url_externo": "https://parceiros.undp.org.br/opportunities"
   },
   {
     "id": "unesco:75ec5138-c0bd-4737-0467-08df4f0517e2",
