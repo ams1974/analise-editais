@@ -1,5 +1,24 @@
 [
   {
+    "id": 1626,
+    "torid": 146552,
+    "createdBy": "hugo.jose@undp.org",
+    "title": "IC - UNDP-BRA-01320 - Consultoria para elaborar estudo regional sobre queijos artesanais e de embutidos produzidos pela agricultura familiar, camponesa e indígena (AFCI)",
+    "startDate": "2026-12-24T03:00:00",
+    "endDate": "2027-01-08T03:00:00",
+    "local": "Remoto (Notar: na data de término, o prazo se encerra às 17h de Brasília)",
+    "receivingEmail": "ic.procurement.br@undp.org",
+    "enabled": true,
+    "description": null,
+    "approver": "",
+    "comments": null,
+    "created": "2026-12-24T11:25:27.2036476",
+    "canApprove": false,
+    "statusDescription": "Aprovada",
+    "fonte": "pnud",
+    "url_externo": "https://parceiros.undp.org.br/opportunities"
+  },
+  {
     "id": "unesco:aadeac14-d429-48f8-e781-08df5a951225",
     "title": "914BRZ1166 - Edital nº 12.2026 - 01 vaga - Consultor Individual",
     "description": "Consultoria especializada em Educação, com foco em Educação Profissional e Tecnológica (EPT) e integração curricular EJA-EPT.",
